@@ -1,4 +1,4 @@
-<img width="432" height="198" alt="image" src="https://github.com/user-attachments/assets/b782238e-9e48-45aa-98f1-7207fb4d2045" />---
+---
 layout: page
 title: "Research"
 permalink: /research/
