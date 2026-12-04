@@ -1,4 +1,4 @@
----
+<img width="432" height="198" alt="image" src="https://github.com/user-attachments/assets/b782238e-9e48-45aa-98f1-7207fb4d2045" />---
 layout: page
 title: "Research"
 permalink: /research/
@@ -297,7 +297,7 @@ permalink: /research/
 <article class="paper-item"
          data-tags="political-parties political-behavior">
 
-<h2>A Party-Made Ladder: Primaries, Drafts, and the Certification of Political Promotion<span class="paper-status">Under Review</span></h2>
+<h2>When Running Is Cheap: Primaries, Drafts, and the Party Certification of Political Ambition<span class="paper-status">Under Review</span></h2>
 
 <!-- 文章下方顯示的研究領域標籤 -->
 <p class="research-fields"><em>Political Parties · Political Behavior</em></p>
@@ -314,7 +314,7 @@ permalink: /research/
 <details>
 <summary>Show Abstract</summary>
 
-<p>Running for higher office is usually read as evidence of political ambition, because it puts a politician’s current seat at risk. Where legislators can run without giving up their seats, a candidacy no longer reveals ambition, and parties must certify it. This article argues that primaries and drafts are two such certification devices. Primaries test the ambition of legislators who choose to compete in winnable races, whereas drafts let parties field endorsed candidates where few would volunteer. Evidence from Taiwan, combining original data on all KMT and DPP legislators elected 2008-2020, a survey experiment, and elite interviews, supports this argument. Legislators enter primaries mainly where their party is strong, and parties draft those with a strong existing base. Voters read the two devices as signals of different strength. Co-partisans reward primary-selected legislators more than drafted ones, whereas out-partisans oppose both.</p>
+<p>Ambition theory treats a run for higher office as evidence of ambition because running usually puts the current seat at risk. In many democracies, however, legislators can run for executive office without giving up their seats. What does a candidacy reveal when running is cheap? This article argues that where parties control nominations, the nomination procedure takes over the signaling role of the candidacy, and that primaries and drafts certify different things. A primary certifies ambition tested against intra-party rivals; a draft certifies the party’s endorsement where few would volunteer. Original data on 396 Taiwanese legislator-terms (2008–2020) show that legislators run mainly when no co-partisan incumbent stands and that parties draft legislators whose districts cover much of the executive constituency. In a survey experiment, co-partisans are 15 percentage points more supportive of primary-selected than of drafted legislators, whereas out-partisans oppose both. The findings specify when a candidacy reveals ambition.</p>
 
 </details>
 
