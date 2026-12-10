@@ -342,6 +342,7 @@ permalink: /research/
   <!-- <a href="/assets/papers/檔名-appendix.pdf" target="_blank">supplementary materials</a> -->
   <!-- <a href="https://dataverse.harvard.edu/..." target="_blank">replication files</a> -->
   <a href="/assets/slides/2025_TPSA_slide.pdf" target="_blank">slides</a>
+  <a href="https://apsa2026.ipostersessions.com/Default.aspx?s=5A-0D-ED-A7-85-A1-9B-9A-72-F1-CA-DB-DA-8B-5B-21#" target="_blank">poster</a>
 </p>
 
 <details>
