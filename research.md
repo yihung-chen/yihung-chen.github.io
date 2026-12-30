@@ -476,7 +476,7 @@ permalink: /research/
 <h2 class="paper-section-title">Work in Progress (SELECTED)</h2>
 
 <ul class="wip-list">
-  <li>Vote Without a Contest: What Invalid Ballots Reveal About Incumbent Strength </li>
+  <li>Votes Without a Contest: What Invalid Ballots Reveal About Incumbent Strength </li>
   <li>Whose Brokers? Redistricting and the Ownership of Electoral Networks </li>
   <li>When the Bottom Goes Quiet: Grassroots Competition as Mobilization Infrastructure </li>
   <li>From Club Good to Public Good: Bureaucratizing Self-Governance and the Erosion of Local Machines in Taiwan</li>
